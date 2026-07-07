@@ -1,0 +1,279 @@
+build_metadata:
+  product_version: ODF 4.23
+  base_registry: quay.io/rhceph-dev/ocs-registry
+  build_tag: 4.23.0-15.konflux
+  status: stable
+  build_type: C
+  relase_candidate: false
+  ceph_warning: false
+  ceph_quay_image: null
+  ceph_rpm_version: null
+  skipped_bundles:
+  - cnsa-dependencies-operator-bundle
+registry_endpoints:
+- quay.io/rhceph-dev/ocs-registry:4.23.0-15.konflux
+- quay.io/rhceph-dev/ocs-registry:latest-stable-4.23
+- quay.io/rhceph-dev/ocs-registry:latest-stable-4.23.0
+- quay.io/rhceph-dev/ocs-registry:4.23.0-15.konflux
+bundles:
+- name: CEPHCSI-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: cephcsi-rhel9-operator
+    sha: sha256:1cfae3e82cbf9ba64d12d59bf042456627d818524a4ef67f31b6a179a7e6626c
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 4cc83255bf2130e01fc8c7b168a17eacb33e5f82
+    nvr: cephcsi-operator-container-v4.23.0-1782366411
+- name: MCG-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-cosi-sidecar-rhel9
+    sha: sha256:2b15641aef3a95323df231fac14aa02226b50901077b1487987111ddbfe422ea
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 6a5a12cb56ede2403b462bb726f0468212ce3578
+    nvr: odf-cosi-sidecar-container-v4.23.0-1782366411
+  - name: mcg-core-rhel9
+    sha: sha256:f3c2edc43a063bc9b40c8ea47db0688f73bd2ca8a9d36370b4194a1f78d27978
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 79225a8c90b4d6e042ba14f401f98cff03a5f5a3
+    nvr: mcg-core-container-v4.23.0-1782366411
+  - name: postgresql-16
+    sha: sha256:cb16884277c60ba0e2adfd7d0342eb87e651c0ecdbe8c8471615059b5c722846
+    version: '1'
+    release: '1782419572'
+    upstream_vcs_ref: null
+    nvr: postgresql-16-container-1-1782419572
+  - name: mcg-rhel9-operator
+    sha: sha256:cc2e8e98e21b917ece33461712a28054ea16d0e435a151dcf3deabe5fdbca106
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: f30a050a5ac24d38e7b1e31c49d7c77e5ce30957
+    nvr: mcg-operator-container-v4.23.0-1782366411
+  - name: odf-cloudnative-pg-rhel9-operator
+    sha: sha256:16d48cb92ac423246fd903876ce0b30a7716687d89456cf9e9a01487f08b422c
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: a4060c152630c9e8958e17d3d23f26b4eb30b69f
+    nvr: odf-cloudnative-pg-operator-container-v4.23.0-1782366411
+- name: OCS-CLIENT-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: ocs-client-rhel9-operator
+    sha: sha256:479a598b3f47f123c5f538eadbd818b3e3ecd9fe255d5f1ab26d6fdb1eb8a2c6
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 6f2a7465ff17f379041491cce886b05aac71dd19
+    nvr: ocs-client-operator-container-v4.23.0-1782366411
+  - name: odf-csi-addons-sidecar-rhel9
+    sha: sha256:e30412cb215bc2491b7651947daa714611c704385706f52960e6e582e2a9d5c5
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: eb32562f17d9bfc6085060f8eed4dcb3226c8acb
+    nvr: odf-csi-addons-sidecar-container-v4.23.0-1782366411
+  - name: cephcsi-rhel9
+    sha: sha256:908e381d61ef33916fefe7fed396e06f990f6a3f1be145bd5b84a33ce14b00fb
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: fdc6ac4ac1da9a2cb8a9a4b349b40b60b3a29045
+    nvr: cephcsi-container-v4.23.0-1781496742
+  - name: ocs-client-console-rhel9
+    sha: sha256:3f1aad4adc95ba67aee096f726690e6daa5f56dce4dfa821e303ad306775cc5f
+    version: v4.23.0
+    release: '1782419914'
+    upstream_vcs_ref: cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f,cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f
+    nvr: ocs-client-console-container-v4.23.0-1782419914
+  - name: odf-external-snapshotter-sidecar-rhel9
+    sha: sha256:5441e125973aa09efe2c09e16ac5ebad663c6f511c254e5dcdd8d7eeda4ce8f6
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: bd705f8eebd072b41a2ea6dd503895887d2c54d7
+    nvr: odf-external-snapshotter-sidecar-container-v4.23.0-1782366411
+- name: OCS-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: postgresql-16
+    sha: sha256:cb16884277c60ba0e2adfd7d0342eb87e651c0ecdbe8c8471615059b5c722846
+    version: '1'
+    release: '1782419572'
+    upstream_vcs_ref: null
+    nvr: postgresql-16-container-1-1782419572
+  - name: mcg-core-rhel9
+    sha: sha256:f3c2edc43a063bc9b40c8ea47db0688f73bd2ca8a9d36370b4194a1f78d27978
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 79225a8c90b4d6e042ba14f401f98cff03a5f5a3
+    nvr: mcg-core-container-v4.23.0-1782366411
+  - name: ocs-rhel9-operator
+    sha: sha256:6f9e791815818429361a7f69d8cfaf9632303f08b9f7bd197cce85aa6e56bea0
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 066388373d55ae33861171f99cc621f969404134
+    nvr: ocs-operator-container-v4.23.0-1782366411
+  - name: rook-ceph-rhel9-operator
+    sha: sha256:86ed59582568c78d68fccc2f2cba2b1cb68bbff51557a6a4c5a4856a69826d59
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: 80ebcf34a840fc2f3b6d800bbcf8a934aaaa9903
+    nvr: rook-ceph-operator-container-v4.23.0-1781496742
+  - name: rhceph-9-rhel9
+    sha: sha256:525d90960f38828aa2ec924e8e97556d4706747fac68f9fde36452644f09c17d
+    version: '9'
+    release: '1781496742'
+    upstream_vcs_ref: null
+    nvr: rhceph-container-9-1781496742
+  - name: odf-must-gather-rhel9
+    sha: sha256:1a0e2715a623a6d97695fd0bc76e2435cec60f21ac1944eb1312f5ed64d8899b
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 1ca003472bf2030a52d998554c61a13d6612409a
+    nvr: odf-must-gather-container-v4.23.0-1782366411
+  - name: ocs-metrics-exporter-rhel9
+    sha: sha256:eadf2f53e8cc4d041d74f3de65494bd30fdd8bf5c2e06c2ed7e032b5a183b871
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: 066388373d55ae33861171f99cc621f969404134
+    nvr: ocs-metrics-exporter-container-v4.23.0-1781496742
+  - name: odf-blackbox-exporter-rhel9
+    sha: sha256:1262dee8a5531361fd9fae4c981a4ba6bb3291599ec31c62265348f3a3c99091
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: a7847a707696419362e6fc998e52b05fb9672942
+    nvr: odf-blackbox-exporter-container-v4.23.0-1782366411
+- name: ODF-CSI-ADDONS-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-csi-addons-rhel9-operator
+    sha: sha256:d0c4c349e7bbdf2cf7f4a83e8bc64fadc11137390c79eeead18a59e278b9e350
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: eb32562f17d9bfc6085060f8eed4dcb3226c8acb
+    nvr: odf-csi-addons-operator-container-v4.23.0-1782366411
+  - name: odf-csi-addons-sidecar-rhel9
+    sha: sha256:e30412cb215bc2491b7651947daa714611c704385706f52960e6e582e2a9d5c5
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: eb32562f17d9bfc6085060f8eed4dcb3226c8acb
+    nvr: odf-csi-addons-sidecar-container-v4.23.0-1782366411
+- name: ODF-EXTERNAL-SNAPSHOTTER-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-external-snapshotter-rhel9-operator
+    sha: sha256:5d558923c234111c0a64f95ca3d709dfa3c4026e41655eafa281da9399808fcc
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: bd705f8eebd072b41a2ea6dd503895887d2c54d7
+    nvr: odf-external-snapshotter-operator-container-v4.23.0-1782366411
+- name: ODF-MULTICLUSTER-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-multicluster-rhel9-operator
+    sha: sha256:dbaa3299c606952f694e5a8ccda4e9fda00824266ed816913aa3fea2f39577c6
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: b97cd4564749a10a6eaf5d231f7fdd7843bec0d8
+    nvr: odf-multicluster-operator-container-v4.23.0-1782366411
+  - name: odf-multicluster-console-rhel9
+    sha: sha256:1fffb6041d1e1541e6f616c835cb3f752c1e8c5b07448e103aa4bfe13240e4cc
+    version: v4.23.0
+    release: '1782419914'
+    upstream_vcs_ref: cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f,cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f
+    nvr: odf-multicluster-console-container-v4.23.0-1782419914
+- name: ODF-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-rhel9-operator
+    sha: sha256:f098d0e274efc5c322271fbb8bf6f573904c4c8d807800cb3a302f7ef62bc8fc
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: b3c404d45dd6ecc93136bf6591cac09a40a5918b
+    nvr: odf-operator-container-v4.23.0-1782366411
+  - name: odf-console-rhel9
+    sha: sha256:c8298c97966fb3db2fb78f174c6c6fd70c54b2d082a8a88b805ab67d9617ee3c
+    version: v4.23.0
+    release: '1782419914'
+    upstream_vcs_ref: cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f,cc265d5211c6c190cf4527fdb5bf06e0f9e1d21f
+    nvr: odf-console-container-v4.23.0-1782419914
+  - name: odf-rhel9-operator
+    sha: sha256:f098d0e274efc5c322271fbb8bf6f573904c4c8d807800cb3a302f7ef62bc8fc
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: b3c404d45dd6ecc93136bf6591cac09a40a5918b
+    nvr: odf-operator-container-v4.23.0-1782366411
+  - name: devicefinder-rhel9
+    sha: sha256:15e0d8ac2ecaaf96388d388a9d4de9f943640ee94ab61551d820e6e3b5cabcf2
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: b3c404d45dd6ecc93136bf6591cac09a40a5918b
+    nvr: devicefinder-container-v4.23.0-1782366411
+- name: ODR-CLUSTER-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odr-rhel9-operator
+    sha: sha256:64e5787cfd02a3c193830c197916446266437abbf657dafd99c6d23ce284a226
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: a5f658bd62802765c90963cc98bc85c2e040f5cb
+    nvr: odr-operator-container-v4.23.0-1782366411
+- name: ODR-HUB-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odr-rhel9-operator
+    sha: sha256:64e5787cfd02a3c193830c197916446266437abbf657dafd99c6d23ce284a226
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: a5f658bd62802765c90963cc98bc85c2e040f5cb
+    nvr: odr-operator-container-v4.23.0-1782366411
+- name: ODR-RECIPE-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odr-rhel9-operator
+    sha: sha256:64e5787cfd02a3c193830c197916446266437abbf657dafd99c6d23ce284a226
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: a5f658bd62802765c90963cc98bc85c2e040f5cb
+    nvr: odr-operator-container-v4.23.0-1782366411
+- name: ODR-VOLSYNC-PLUGIN-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odr-volsync-plugin-rhel9-operator
+    sha: sha256:ce118dcb109783a5d3d8d19b700e8859e53ea8b055ae959c805edb9c725add0e
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: 5d7659d8421c417e4129a70b6c3811a51cab0efa
+    nvr: odr-volsync-plugin-operator-container-v4.23.0-1782366411
+  - name: odr-volsync-plugin-mover-rhel9
+    sha: sha256:4c94e0121ea8a6d3a1833e240244c53dce3931254159b9b19bbac623d17ea529
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: 5d7659d8421c417e4129a70b6c3811a51cab0efa
+    nvr: odr-volsync-plugin-mover-container-v4.23.0-1781496742
+- name: ROOK-CEPH-OPERATOR-BUNDLE
+  version: V4.23.0-15
+  images:
+  - name: odf-drbd-rhel9
+    sha: sha256:d16204f09047ae26690fb0a3f8c12b04b9319411cdede1c73a4ef37e05501847
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: null
+    nvr: odf-drbd-container-v4.23.0-1782366411
+  - name: rook-ceph-rhel9-operator
+    sha: sha256:86ed59582568c78d68fccc2f2cba2b1cb68bbff51557a6a4c5a4856a69826d59
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: 80ebcf34a840fc2f3b6d800bbcf8a934aaaa9903
+    nvr: rook-ceph-operator-container-v4.23.0-1781496742
+  - name: odf-csi-addons-sidecar-rhel9
+    sha: sha256:e30412cb215bc2491b7651947daa714611c704385706f52960e6e582e2a9d5c5
+    version: v4.23.0
+    release: '1782366411'
+    upstream_vcs_ref: eb32562f17d9bfc6085060f8eed4dcb3226c8acb
+    nvr: odf-csi-addons-sidecar-container-v4.23.0-1782366411
+  - name: cephcsi-rhel9
+    sha: sha256:908e381d61ef33916fefe7fed396e06f990f6a3f1be145bd5b84a33ce14b00fb
+    version: v4.23.0
+    release: '1781496742'
+    upstream_vcs_ref: fdc6ac4ac1da9a2cb8a9a4b349b40b60b3a29045
+    nvr: cephcsi-container-v4.23.0-1781496742
